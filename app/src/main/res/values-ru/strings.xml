@@ -2,6 +2,11 @@
 <resources>
     <string name="app_name">Эстимейт</string>
 
+    <string name="top_app_bar_search">Поиск</string>
+    <string name="top_app_bar_open_search">Открыть поиск</string>
+    <string name="top_app_bar_close_search">Закрыть поиск</string>
+    <string name="top_app_bar_clear_search">Очистить поисковый запрос</string>
+
     <string name="nav_archive">Архив</string>
     <string name="nav_estimate">Смета</string>
     <string name="nav_catalog">Каталог</string>

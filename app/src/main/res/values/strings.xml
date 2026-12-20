@@ -2,6 +2,11 @@
 <resources>
     <string name="app_name">Estimate</string>
 
+    <string name="top_app_bar_search">Search</string>
+    <string name="top_app_bar_open_search">Open search</string>
+    <string name="top_app_bar_close_search">Close search</string>
+    <string name="top_app_bar_clear_search">Clear search text</string>
+
     <string name="nav_archive">Archive</string>
     <string name="nav_estimate">Estimate</string>
     <string name="nav_catalog">Catalog</string>
