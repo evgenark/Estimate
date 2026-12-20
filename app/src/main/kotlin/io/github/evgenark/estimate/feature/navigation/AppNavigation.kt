@@ -16,8 +16,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import io.github.evgenark.estimate.feature.archive.ArchiveScreen
 import io.github.evgenark.estimate.feature.catalog.CatalogScreen
 import io.github.evgenark.estimate.feature.catalog.CatalogViewModel
+import io.github.evgenark.estimate.feature.estimate.EstimateScreen
+import io.github.evgenark.estimate.feature.service.ServiceScreen
 import kotlinx.coroutines.launch
 
 @Composable
@@ -64,10 +67,19 @@ fun AppNavigation(
             pageSpacing = 0.dp
         ) { page ->
             when (sections[page]) {
+                AppSection.ARCHIVE -> {
+                    ArchiveScreen()
+                }
+                AppSection.ESTIMATE -> {
+                    EstimateScreen()
+                }
                 AppSection.CATALOG -> {
                     CatalogScreen(
                         viewModel = catalogViewModel
                     )
+                }
+                AppSection.SERVICE -> {
+                    ServiceScreen()
                 }
 
                 else -> {
