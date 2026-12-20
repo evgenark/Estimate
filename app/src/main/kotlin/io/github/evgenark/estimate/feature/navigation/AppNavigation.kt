@@ -26,6 +26,7 @@ fun AppNavigation(
 ) {
     val sections = AppSection.entries
     val pagerState = rememberPagerState(
+        initialPage = sections.indexOf(AppSection.ESTIMATE),
         pageCount = { sections.size }
     )
     val coroutineScope = rememberCoroutineScope()

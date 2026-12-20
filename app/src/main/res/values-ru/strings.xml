@@ -11,4 +11,5 @@
     <string name="catalog_search">Поиск</string>
     <string name="catalog_open_search">Поиск по каталогу</string>
     <string name="catalog_close_search">Закрыть поиск</string>
+    <string name="catalog_clear_search">Очистить поисковый запрос</string>
 </resources>

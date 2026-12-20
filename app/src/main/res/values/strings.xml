@@ -11,4 +11,5 @@
     <string name="catalog_search">Search</string>
     <string name="catalog_open_search">Search catalog</string>
     <string name="catalog_close_search">Close search</string>
+    <string name="catalog_clear_search">Clear search text</string>
 </resources>
