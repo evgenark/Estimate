@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Эстимейт</string>
+
+    <string name="nav_archive">Архив</string>
+    <string name="nav_estimate">Смета</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_service">Сервис</string>
+
+    <string name="catalog_title">Каталог</string>
+    <string name="catalog_search">Поиск</string>
+    <string name="catalog_open_search">Поиск по каталогу</string>
+    <string name="catalog_close_search">Закрыть поиск</string>
 </resources>
